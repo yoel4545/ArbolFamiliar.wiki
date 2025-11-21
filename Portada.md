@@ -11,9 +11,9 @@ Curso: Algoritmos y Estructuras de Datos I
 
 Código del curso: CE-2103
 
-ÁRBOL GENEALÓGICO
+Árbol genealógico
 
-Leonardo Araya Martinez
+Leonardo Araya Martínez
 
 Nombre de los estudiantes:
 
