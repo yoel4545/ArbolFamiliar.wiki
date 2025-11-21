@@ -14,7 +14,7 @@
 
 [Introducción](https://github.com/yoel4545/ArbolFamiliar/wiki/Introduccion)
 
-[Diagramas de arquitectura](https://github.com/yoel4545/ArbolFamiliar/wiki/Diagrama-A)
+[Diagrama de arquitectura](https://github.com/yoel4545/ArbolFamiliar/wiki/Diagrama-A)
 
 [Diagrama de clases]
 
