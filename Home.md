@@ -1,4 +1,4 @@
-¡Bienvenidos a la wiki del Árbol Genealógico!
+¡Bienvenidos a la wiki del Árbol Familiar!
 
 Aquí explicaremos las bases de nuestro proyecto, su arquitectura y clases con sus respectivos diagramas, para cualquier programador que guste tomar un vistazo.
 
