@@ -21,6 +21,8 @@ Litzy Bonilla Jiménez 2025066394
 
 Eythan Yohel Mendez Rodriguez 2025091931
 
+Daniel Ulate Solera 2025082290
+
 Cartago, Costa Rica
 
 Noviembre, 2025
