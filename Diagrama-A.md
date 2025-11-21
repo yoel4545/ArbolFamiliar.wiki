@@ -1,0 +1,8 @@
+<img width="571" height="431" alt="image" src="https://github.com/user-attachments/assets/4b779c62-63b8-4dfd-99d1-0317de88e189" />
+
+
+Figura 1. Diagrama de arquitectura del sistema Árbol Familiar
+
+En la figura 1 se presenta una representación visual más clara de lo que sería la arquitectura de nuestro proyecto, el cual contiene 3 capas dentro del espacio ArbolFamiliar y una capa en ArbolFamiliar.Tests.
+
+En ArbolFamiliar podemos encontrar la capa de la interfaz gráfica (GUI), allí es donde el usuario llega a envolverse con el código de manera abstracta, la interfaz es un portal que conecta a el código con el usuario mediante cada interacción con la pantalla, cada movimiento o acción tomada en la interfaz llama a la lógica escondida detrás de el monitor, entre las líneas de código que mantienen el programa funcionando y después de que se ejecutase el comando necesario según el mensaje que envió la GUI, esta se actualizara siguiendo los nuevos lineamientos que dicten la lógica. En nuestro proyecto nuestra GUI esta conformada por formularios, tales como arbolForm que muestra el árbol genealógico dentro de la aplicación, tenemos a Mapa, es el formulario encargado de inicializar el mapa y mostrar la distancia de los familiares, pero en los formularios también podemos además de solo visualizar información editarla mediante por ejemplo el PersonForm por donde se recolectan los datos de los familiares. Gracias a estos componentes el usuario llega a interactuar y a recibir cambios y respuestas en tiempo real de la GUI.
