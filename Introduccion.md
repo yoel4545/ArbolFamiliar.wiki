@@ -1,1 +1,4 @@
 Árbol Familiar ha sido un proyecto académico en el cual como compañeros, hemos creado un sistema para gestionar nuestra ascendencia y descendencia a lo largo de numerosas generaciones. También se trabajó para mantener un sistema de rastreo a nivel mundial sobre el paradero de los familiares en el árbol genealógico por medio de un sistema de coordenadas y un mapa virtual interactivo. Nuestra misión fue crear una aplicación confiable capaz de manejar grandes bloques de información y capaz de acercar más a los usuarios con su historia, de donde vienen y con quienes son.
+
+
+Además mientras trabajamos en el proyecto tuvimos la oportunidad de aplicar el conocimiento adquirido en las clases de algoritmos y estructuras de datos I, demostrando el gran alcance que tienen estas herramientas a la hora de desarrollar sistemas complejos.
