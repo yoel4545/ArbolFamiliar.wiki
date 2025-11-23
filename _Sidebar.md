@@ -20,4 +20,6 @@
 
 [Explicación diagrama de clases]
 
+[Aprendizajes](https://github.com/yoel4545/ArbolFamiliar/wiki/Aprendizaje)
+
 [Manual de usuario]
