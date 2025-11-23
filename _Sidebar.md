@@ -16,8 +16,8 @@
 
 [Diagrama de arquitectura](https://github.com/yoel4545/ArbolFamiliar/wiki/Diagrama-A)
 
-[Diagrama de clases]
+[Diagrama de UML de clases](https://github.com/yoel4545/ArbolFamiliar/wiki/Diagrama-UML)
 
-[Aprendizajes]
+[Explicación diagrama de clases]
 
 [Manual de usuario]
