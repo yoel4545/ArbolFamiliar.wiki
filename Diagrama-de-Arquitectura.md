@@ -5,7 +5,28 @@ Figura 1. Diagrama de arquitectura del sistema Árbol Familiar
 
 En la figura 1 se presenta una representación visual más clara de lo que sería la arquitectura de nuestro proyecto, el cual contiene 3 capas dentro del espacio ArbolFamiliar y una capa en ArbolFamiliar.Tests.
 
+***
+
 En ArbolFamiliar podemos encontrar la capa de la interfaz gráfica (GUI), allí es donde el usuario llega a envolverse con el código de manera abstracta, la interfaz es un portal que conecta a el código con el usuario mediante cada interacción con la pantalla, cada movimiento o acción tomada en la interfaz llama a la lógica escondida detrás de el monitor, entre las líneas de código que mantienen el programa funcionando y después de que se ejecutase el comando necesario según el mensaje que envió la GUI, esta se actualizara siguiendo los nuevos lineamientos que dicten la lógica. En nuestro proyecto nuestra GUI esta conformada por formularios, tales como arbolForm que muestra el árbol genealógico dentro de la aplicación, tenemos a Mapa, es el formulario encargado de inicializar el mapa y mostrar la distancia de los familiares, pero en los formularios también podemos además de solo visualizar información editarla mediante por ejemplo el PersonForm por donde se recolectan los datos de los familiares. Gracias a estos componentes el usuario llega a interactuar y a recibir cambios y respuestas en tiempo real de la GUI.
+
+En nuestro proyecto, la GUI está conformada por varios formularios que permiten visualizar, editar, navegar y analizar la información genealógica y geográfica.
+
+Uno de los principales formularios es arbolForm, que muestra el árbol genealógico dentro de la aplicación. Aquí el usuario puede moverse libremente por el árbol con clic y arrastre, aplicar zoom con la rueda del mouse, y seleccionar personas haciendo clic en sus nodos. Al seleccionar una persona, se actualiza el panel lateral con su información, incluyendo nombre, edad, fechas, hijos y coordenadas. Este panel también contiene botones como “Agregar Hijo”, “Agregar Padre”, “Agregar Pareja”, “Eliminar”, “Cambiar Información” y “Centrar Vista”, que permiten modificar la estructura familiar en tiempo real. Además, se muestra la foto de perfil de la persona con un marco decorativo, reforzando la experiencia visual.
+
+Tenemos también el formulario Mapa, encargado de inicializar el mapa y mostrar la distancia entre los familiares. Este mapa interactivo, construido con GMap.NET, despliega marcadores personalizados con fotos, líneas que conectan a los familiares y textos que indican distancias significativas. Al hacer clic en un marcador, se abre una ventana con todas las distancias desde esa persona hacia los demás. Además, el botón “Ver estadísticas” permite calcular el par más cercano, el más lejano y la distancia promedio entre todos los familiares.
+
+Pero en los formularios también podemos, además de solo visualizar información, editarla. Por ejemplo, el PersonForm es el formulario por donde se recolectan los datos de los familiares. Aquí el usuario puede ingresar nombre, cédula, fechas, estado (vivo o fallecido), coordenadas geográficas y fotografía. 
+
+Cuando el usuario desea asignar coordenadas geográficas a una persona, se abre el formulario MapaSeleccion, que permite hacer clic en el mapa para seleccionar una ubicación. Una vez confirmada, la latitud y longitud se transfieren al formulario de edición.
+
+Además, contamos con el formulario DistanciasForm, que aparece cuando se hace clic en un marcador del mapa. Este muestra información básica de la persona y una lista con distancias hacia todos los demás familiares.
+
+Para asistir al usuario , existe el formulario Ayuda, que contiene un centro de asistencia con varias pestañas: Introducción, Árbol Genealógico, Mapa Interactivo, Consejos y Problemas Comunes. Cada pestaña tiene contenido explicativo que guía al usuario paso a paso.
+
+Finalmente, la pantalla principal del sistema es Form1, que actúa como menú inicial. Contiene varios botones visuales que permiten abrir el árbol genealógico, el mapa o el centro de ayuda. También incluye un botón para salir de la aplicación. 
+
+***
+
 
 En la capa de la lógica del sistema, está el corazón del proyecto donde se procesan las reglas y algoritmos que mantienen funcionando la aplicación. Cada interacción percibida desde la GUI llega hasta esta capa, donde se interpreta y se ejecuta la acción solicitada. Aquí se encuentran las clases encargadas de modelar las relaciones familiares y geográficas, tales como ArbolGenealogico, encargado de gestionar la ascendencia y descendencia entre personas, GrafoGeografico, que calcula las distancias entre familiares y Person, que representa a cada integrante con sus atributos, fechas y coordenadas. Además, componentes como MarcadorPersonalizado y TextoEnMapa ayudan a una mejor representación visual de la información. Gracias a esta capa, el sistema puede responder de manera eficaz a lo que desea el usuario, asegurando que los datos se mantengan consistentes y que la aplicación refleje en tiempo real los cambios que se producen en el árbol genealógico y en el mapa.
 
