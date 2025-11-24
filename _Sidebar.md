@@ -22,4 +22,4 @@
 
 [Aprendizajes](https://github.com/yoel4545/ArbolFamiliar/wiki/Aprendizaje)
 
-[Manual de usuario]
+[Manual de usuario](https://github.com/yoel4545/ArbolFamiliar/wiki/Manual-de-usuario)
