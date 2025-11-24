@@ -28,8 +28,21 @@ Finalmente, la pantalla principal del sistema es Form1, que actúa como menú in
 ***
 
 
-En la capa de la lógica del sistema, está el corazón del proyecto donde se procesan las reglas y algoritmos que mantienen funcionando la aplicación. Cada interacción percibida desde la GUI llega hasta esta capa, donde se interpreta y se ejecuta la acción solicitada. Aquí se encuentran las clases encargadas de modelar las relaciones familiares y geográficas, tales como ArbolGenealogico, encargado de gestionar la ascendencia y descendencia entre personas, GrafoGeografico, que calcula las distancias entre familiares y Person, que representa a cada integrante con sus atributos, fechas y coordenadas. Además, componentes como MarcadorPersonalizado y TextoEnMapa ayudan a una mejor representación visual de la información. Gracias a esta capa, el sistema puede responder de manera eficaz a lo que desea el usuario, asegurando que los datos se mantengan consistentes y que la aplicación refleje en tiempo real los cambios que se producen en el árbol genealógico y en el mapa.
+En la capa de la lógica del sistema, está el corazón del proyecto donde se procesan las reglas y algoritmos que mantienen funcionando la aplicación. Cada interacción percibida desde la GUI llega hasta esta capa, donde se interpreta y se ejecuta la acción solicitada. 
+
+El GrafoGenealogico es el encargado de gestionar la ascendencia y descendencia entre personas, permitiendo agregar hijos, padres y parejas, y administrando la eliminación de integrantes bajo distintas condiciones. Además, calcula las posiciones de los nodos en el árbol genealógico, organizando niveles y relaciones para que la representación visual sea clara y ordenada.
+
+Por otro lado, el GrafoGeografico se ocupa de las relaciones espaciales entre familiares. A partir de las coordenadas de cada persona, calcula las distancias usando la fórmula de Haversine, construye un grafo con todas las conexiones posibles y permite obtener estadísticas como el par más cercano, el más lejano y la distancia promedio entre todos los integrantes. Este cálculo es la base que alimenta el mapa interactivo, ofreciendo al usuario una visión geográfica de su familia.
+
+La clase Person representa a cada integrante con sus atributos básicos: nombre, cédula, fechas de nacimiento y fallecimiento, fotografía y coordenadas geográficas. Además, administra las relaciones familiares —hijos, padres y pareja con validaciones que garantizan coherencia en edades y fechas. Cada persona es un nodo completo, con identidad propia y datos que se integran tanto en el grafo genealógico como en el geográfico.
+
+Complementando estas estructuras, componentes como el MarcadorPersonalizado y el TextoEnMapa enriquecen la representación visual. El primero convierte a cada persona en un marcador dentro del mapa, mostrando su fotografía y datos básicos, mientras que el segundo despliega directamente sobre el mapa las distancias en kilómetros entre familiares, reforzando la claridad de las conexiones.
+
+***
 
 La ultima capa de Árbol Familiar, Servicios, no es una capa que tenga relación directa a la lógica del sistema, pero esta sí brinda recursos que permiten a la aplicación su correcta ejecución. En nuestro proyecto, el servicio principal es GMap.NET.WindowsForm, que nos brinda la capacidad de desplegar mapas interactivos y ubicar a los familiares en coordenadas reales dentro de un mapa mundial virtual. Gracias a esta capa, la aplicación logra llevar  más allá sus capacidades, ofreciendo al usuario una experiencia enriquecedora con mapas dinámicos y un entorno configurado para soportar grandes volúmenes de información.
+
+***
+
 
 En ArbolFamiliar.Tests, se hace uso de MSTest Adapter y MSTest.TestFramework. esta capa tienen como objetivo garantizar la eficacia de la capa de lógica, validando que las relaciones familiares, los cálculos geográficos y la consistencia de los datos personales funcionen correctamente. La lista de los casos evaluados esta conformada por pruebas como: La correcta asignación de hijos y padres, la relación bidireccional entre parejas, la eliminación de personas del grafo genealógico, el cálculo de distancias y promedios en el GrafoGegrafico, así como la verificación de edades y fechas válidas en los objetos Person. Gracias a este bloque, el sistema asegura que el algoritmo responda de manera precisa y coherente, permitiendo al desarrollador avanzar con certeza de que su proyecto no va a fallar en un futuro, con la verificación de las pruebas.
