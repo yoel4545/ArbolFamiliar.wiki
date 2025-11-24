@@ -49,7 +49,7 @@ Y si vuelve al mapa al posicionar su cursor sobre alguna persona vera su nombre 
 <img width="1011" height="761" alt="Captura de pantalla 2025-11-24 011727" src="https://github.com/user-attachments/assets/719030de-e049-4c3e-9488-5fa82a3289a7" />
 
 
-Como ultima función del mapa, un doble clic sobre la persona desplegara una lista de distancias para mayor claritud.
+Como ultima función del mapa, un doble clic sobre la persona desplegara una lista de distancias para mayor claridad.
 
 <img width="513" height="662" alt="image" src="https://github.com/user-attachments/assets/eaa43624-9da2-434c-901c-3472ee92d933" />
 
