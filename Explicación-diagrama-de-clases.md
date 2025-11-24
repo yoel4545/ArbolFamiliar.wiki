@@ -17,6 +17,7 @@ Formularios Principales de la Interfaz:
 Form1: actúa como la pantalla principal de la aplicación, gestionando la navegación entre los diferentes módulos manteniendo el estado de la ventana activa actual.
 
 ArbolForm: implementa la interfaz primaria de visualización e interacción con el árbol genealógico. Integra el componente gráfico de renderización del árbol, botones para operaciones como Eliminar, añadir y cambiar. Además de funcionalidades de análisis de componentes.
+
 Mapa: constituye el modulo cartográfico interactivo que muestra geográficamente las personas en sus ubicaciones reales. Combina la visualización de los marcadores personalizados con el análisis de relaciones, permitiendo identificar conexiones familiares en el contexto geográfico.
 
 PersonForm: Implementa un formulario para la gestión de información personal, con validación integrada de datos y soporte para selección de fotografías.
