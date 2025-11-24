@@ -7,3 +7,9 @@ En el lateral izquierdo de la imagen podemos observar cinco botones, para intera
 <img width="458" height="651" alt="Captura de pantalla 2025-11-24 011128" src="https://github.com/user-attachments/assets/b21ea58a-c506-4c8d-839b-b52571aa4abb" />
 
 Como observara este menú funciona para recolectar la información de sus parientes, dentro de sus cualidades destaca un calendario interactivo para establecer fechas de nacimientos o fallecimientos (si quita la marca en la casilla de persona viva, se habilitara ese calendario). Puede seleccionar desde su galería local una imagen de la persona que esta registrando en el sistema para que sea mostrada en el mapa familiar. De no saber sus coordenadas con exactitud puede presionar el botón "seleccionar ubicación en el mapa", y el mapa mundial interactivo aparecerá ( para moverse por el mismo puede hacer doble clic y desplazarse al rededor del mapa, si necesita ampliar el mapa en una zona especifica, ubique el cursor sobre el sector que desea ampliar y haga zoom in, para alejarse zoom out).
+
+<img width="1276" height="760" alt="Captura de pantalla 2025-11-24 011649" src="https://github.com/user-attachments/assets/98a85369-5a5a-4eca-a49b-fd273141be98" />
+
+Para extender el árbol familiar, solamente seleccione el nodo al que desea agregar familiares, puede utilizar los botones de: añadir padre, pareja o hijo. Una vez creados varios nodos tu árbol empezara a tomar forma, en cualquier momento que sea necesario se puede editar información del nodo que se desee.
+
+
