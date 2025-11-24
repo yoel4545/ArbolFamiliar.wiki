@@ -1,6 +1,7 @@
 En el diagrama presentado se encuentran clases como Person, GrafoGenealogico, GrafoGeografico, MarcadorPersonalizado, TextoEnMapa, Form1, PersonForm, DistanciasForm, Ayuda, Mapa, ArbolForm y MapaSeleccion, que se clasifican principalmente en formularios de Windows Forms y clases de dominio del sistema.
 
 Clases Principales del proyecto
+
 Person: Es la entidad del sistema que representa a cada individuo en el árbol genealógico. Contiene toda la información personal como nombre identificación, fechas de nacimiento y fallecimiento, ubicación geográfica, y una ruta de fotografía. Gestiona las relaciones familiares a través de listas de hijos, un arreglo de padres y una referencia a la pareja. Sus métodos permiten gestionar relaciones familiares y validar la coherencia temporal de las fechas
 
 GrafoGenealogico: Constituye el núcleo de la lógica del sistema, implementando la estructura del grafo que modela las relaciones familiares. La clase configura parámetros de visualización como espaciado horizontal y vertical, radio de los nodos. Sus operaciones principales incluyen la construcción incremental del árbol mediante la adición de personas, hijos, padres y parejas. Además de funcionalidades para dibujar nodos y conexiones. También proporciona métodos de utilidad para identificar raíces del árbol y operaciones en este
